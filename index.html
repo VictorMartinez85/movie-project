@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h1>🎬 Popcorn Picks </h1>
+      <p>Discover your next favorite movie</p>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="search-section">
+      <h2>Find Your Movie</h2>
+
+      <form id="search-form">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search for a movie..."
+          required
+        >      
+
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="filters">
+
+        <label for="type-filter">Filter:</label>
+        <select id="type-filter">
+          <option value="all">All Types</option>
+          <option value="movie">Movies</option>
+          <option value="series">Series</option>
+        </select>
+
+        <label for="sort-filter">Sort:</label>
+        <select id="sort-filter">
+          <option value="title">Title (A-Z)</option>
+          <option value="year-new">Year (Newest)</option>
+          <option value="year-old">Year (Oldest)</option>
+        </select>
+
+      </div>
+    </section>
+
+    <section class="results-section">
+      <h2>Search Results</h2>
+
+      <p id="status-message">
+        Search for a movie to get started!
+      </p>
+
+      <div id="loading" class="loading hidden">
+        Loading movies...
+      </div>
+
+      <div id="movie-results" class="movie-grid"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Popcorn Picks </p>
+  </footer>
+
+</body>
+</html>

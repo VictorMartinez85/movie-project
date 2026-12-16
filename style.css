@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+  min-height: 100vh;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  background: #1f2937;
+  text-align: center;
+  padding: 25px;
+}
+
+.navbar h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.navbar p {
+  color: #d1d5db;
+}
+
+/* SEARCH SECTION */
+
+.search-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.search-section h2 {
+  margin-bottom: 20px;
+}
+
+#search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+#search-input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  min-width: 0;
+}
+
+button {
+  padding: 14px 22px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b20710;
+}
+
+/* FILTERS */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.filters select {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* RESULTS */
+
+.results-section {
+  padding: 20px 5%;
+}
+
+.results-section h2 {
+  margin-bottom: 20px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.movie-card {
+  background: #1f2937;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 15px;
+}
+
+.movie-info h3 {
+  margin-bottom: 8px;
+}
+
+.movie-info p {
+  color: #d1d5db;
+  margin-top: 5px;
+}
+
+/* LOADING */
+
+.loading {
+  text-align: center;
+  padding: 25px;
+  color: #facc15;
+}
+
+.hidden {
+  display: none;
+}
+
+/* FOOTER */
+
+footer {
+  background: #1f2937;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: #d1d5db;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .navbar h1 {
+    font-size: 25px;
+  }
+
+  #search-form {
+    flex-direction: column;
+  }
+
+  #search-input,
+  #search-form button {
+    width: 100%;
+  }
+
+  .movie-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .movie-card img {
+    height: 220px;
+  }
+}
